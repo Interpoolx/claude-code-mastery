@@ -1,4 +1,4 @@
 claude-code-mastery.code-workspace
 .claude
 setup_course.bat
-setup_course copy.bat
+setup_course*.bat
