@@ -251,7 +251,7 @@ Some lessons in this course are adapted from publicly available writing by pract
 
 | Author | Lesson adapted from | Original source |
 |---|---|---|
-| **Thariq** -- [@trq212](https://x.com/trq212), Anthropic | [4.7 -- Skills in the wild](lessons/4.7-skills-in-the-wild.md) | [X post](https://x.com/trq212/status/2033949937936085378) |
+| **Thariq** -- [@trq212](https://x.com/trq212), Anthropic | [4.7 -- Skills in the wild](https://github.com/Interpoolx/claude-code-mastery/blob/main/lessons/day-02-steering/4.7-skills-in-the-wild.md) | [X post](https://x.com/trq212/status/2033949937936085378) |
 
 These authors did not contribute to this repo directly -- their public writing was simply too good not to teach from. If you're one of them and want something changed or removed, open an issue.
 
