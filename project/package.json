@@ -1,0 +1,10 @@
+{
+  "name": "claude-code-mastery-project",
+  "version": "0.1.0",
+  "description": "Course project — built across all 6 days",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/index.test.js"
+  }
+}
