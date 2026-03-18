@@ -1,3 +1,7 @@
+NOTE: This is a work in progress. I am creating this course for the community and will be updating it as I go.
+
+----
+
 # Claude Code Mastery
 ### *Stop prompting. Start engineering.*
 
